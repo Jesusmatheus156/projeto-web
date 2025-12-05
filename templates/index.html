@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1 class="mb-4">Notícias</h1>
+
+{% for p in posts %}
+<div class="card mb-3">
+    <div class="card-body">
+        <h4>{{ p.title }}</h4>
+        <p>{{ p.content }}</p>
+    </div>
+</div>
+{% else %}
+<p>Nenhuma notícia disponível.</p>
+{% endfor %}
+{% endblock %}

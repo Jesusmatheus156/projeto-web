@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="col-md-4 offset-md-4">
+    <h3 class="text-center">Criar Conta</h3>
+
+    <form method="POST">
+        <input name="username" class="form-control mb-3" placeholder="Usuário" required>
+        <input name="password" type="password" class="form-control mb-3" placeholder="Senha" required>
+
+        <button class="btn btn-success w-100">Registrar</button>
+
+        <p class="text-center mt-3">
+            Já tem conta? <a href="{{ url_for('login') }}">Entrar</a>
+        </p>
+    </form>
+</div>
+{% endblock %}
